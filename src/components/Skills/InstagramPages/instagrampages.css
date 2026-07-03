@@ -1,0 +1,116 @@
+.instagram-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  background-color: rgb(30, 30, 30);
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* Başlık */
+.instagram-title {
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  color: #fff;
+}
+
+.instatitle {
+  color: rgb(247, 159, 187);
+}
+
+/* Balon alanı */
+.instagram-balloons {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+/* Ana balon */
+.instagram-balloon {
+  border-radius: 40px;
+  padding: 3rem 2rem;
+  max-width: 400px;
+  background: rgba(247, 159, 187, 0.85);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  color: #fff;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.instagram-balloon:hover {
+  transform: scale(1.08);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+/* Profil fotoğrafı */
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  object-fit: cover;
+  border: 5px solid rgba(255, 255, 255, 0.9);
+}
+
+/* Kullanıcı adı */
+.instagram-username {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #fff;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.3);
+}
+
+/* Açıklama yazısı */
+.instagram-text {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #fff;
+  opacity: 0.95;
+  max-width: 300px;
+}
+
+/* Alt link artık kullanılmıyor ama yedek olarak kalsın */
+.instagram-link {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.6rem 1.8rem;
+  border-radius: 25px;
+  background-color: rgba(247, 159, 187, 0.85);
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.instagram-link:hover {
+  background-color: #f79fbb;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+}
+
+.instagram-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #fff;
+    color: #d98aa8;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.instagram-button:hover {
+    transform: translateY(-3px);
+    background: #f6f6f6;
+    box-shadow: 0 8px 20px rgba(0,0,0,.2);
+}

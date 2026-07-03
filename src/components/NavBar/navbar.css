@@ -1,0 +1,125 @@
+.navbar {
+    background: rgb(30, 30, 30);
+    height: 5rem;
+    width: 100%;
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+}
+
+/* Logo */
+.logo {
+    object-fit: cover;
+    height: 2rem;
+    width: 2rem;
+    cursor: pointer;
+}
+
+/* Menü */
+.desktopMenuListItem {
+    margin: 1rem;
+    cursor: pointer;
+    color: white;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.desktopMenuListItem:hover {
+    color: rgb(247, 159, 187);
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid rgb(247, 159, 187);
+}
+
+.active {
+    color: rgb(247, 159, 187);
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid rgb(247, 159, 187);
+}
+
+.desktopMenuBtn {
+  background: rgba(247, 159, 187, 0.8); /* skill-card gibi yarı şeffaf pembe */
+  color: #fff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1.2rem;
+  border-radius: 1.5em;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+.desktopMenuBtn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(247, 159, 187, 0.4);
+  background: rgba(247, 159, 187, 0.7); /* biraz daha yoğun renk */
+}
+
+.desktopMenuBtn:active {
+  transform: scale(0.97);
+  box-shadow: 0 3px 10px rgba(247, 159, 187, 0.3);
+}
+
+/* Mobil menü */
+.mobMenu {
+    display: none;
+    object-fit: cover;
+    height: 1.8rem;
+    cursor: pointer;
+    margin-left: 1rem; /* Sol boşluk ekledik */
+}
+
+/* Açılır mobil menü */
+.navMenu {
+    position: absolute;
+    top: 4rem;
+    right: 2rem;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    padding: 0.5rem;
+    height: fit-content;
+    min-width: 15rem;
+    background: rgb(40, 40, 40);
+    border-radius: 1rem;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.listItem {
+    color: white;
+    padding: 0.75rem 2rem;
+    margin: 0.25rem;
+    background: rgb(30, 30, 30);
+    border-radius: 0.5rem;
+    transition: all 0.3s ease;
+}
+
+.listItem:hover {
+    background: rgb(50, 50, 50);
+    color: rgb(247, 159, 187);
+}
+
+
+
+/* Mobil görünüm */
+@media screen and (max-width: 720px) {
+    .mobMenu {
+        display: flex;
+    }
+    .desktopMenu {
+        display: none;
+    }
+    .desktopMenuBtn {
+        display: none;
+    }
+}

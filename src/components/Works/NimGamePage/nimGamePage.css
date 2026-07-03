@@ -1,0 +1,169 @@
+@import "../RennesAppPage/rennesAppPage.css";
+
+.nimGreenText{
+    color:#1F6F4A;
+}
+
+.thirdImageWrapper{
+    position:sticky;
+    top:180px;
+    z-index:3;
+}
+
+.nimLowerDescription{
+    width:100%;
+    padding:120px 8% 100px;
+}
+
+.nimDescriptionCard{
+
+    max-width:1200px;
+    margin:auto;
+
+    padding:50px 60px;
+
+    border-radius:32px;
+
+    background:linear-gradient(135deg,#2E8B57,#1F6F4A);
+
+    box-shadow:0 20px 45px rgba(35,120,75,.35);
+
+    color:white;
+}
+
+.nimDescriptionCard h2{
+
+    text-align:center;
+
+    font-size:2.5rem;
+
+    margin-bottom:28px;
+}
+
+.nimDescriptionCard p{
+
+    text-align:center;
+
+    font-size:1.1rem;
+
+    line-height:1.9;
+
+    max-width:950px;
+
+    margin:auto;
+}
+
+.nimSmallBubbles{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:14px;
+
+    margin-top:35px;
+}
+
+.nimSmallBubbles div{
+
+    background:rgba(255,255,255,.18);
+
+    backdrop-filter:blur(8px);
+
+    padding:11px 20px;
+
+    border-radius:999px;
+
+    font-weight:600;
+
+    white-space:nowrap;
+}
+
+.nimButtons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    margin-top:38px;
+}
+
+.nimButtons a{
+
+    min-width:280px;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-weight:700;
+
+    padding:17px 28px;
+
+    border-radius:999px;
+
+    background: linear-gradient(135deg, #184D33, #0F3D27);
+
+    box-shadow:0 15px 30px rgba(15,80,45,.35);
+
+    transition:.25s;
+}
+
+.nimButtons a:hover{
+
+    transform:translateY(-3px);
+
+    background: linear-gradient(135deg, #20613F, #184D33);
+}
+
+.nimSmallBubbles div {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nimSmallBubbles div:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+@media(max-width:900px){
+
+    .nimDescriptionCard{
+
+        padding:35px 24px;
+    }
+
+    .nimDescriptionCard h2{
+
+        font-size:2rem;
+    }
+
+    .nimDescriptionCard p{
+
+        text-align:left;
+
+        font-size:1rem;
+    }
+
+    .nimButtons{
+
+        flex-direction:column;
+
+        align-items:center;
+    }
+
+    .nimButtons a{
+
+        width:100%;
+
+        max-width:340px;
+    }
+
+}

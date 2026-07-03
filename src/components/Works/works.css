@@ -1,0 +1,121 @@
+#works {
+  width: 100%;
+  height: calc(100vh - 4rem);
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+  text-align: center;
+  overflow: hidden;
+  box-sizing: border-box;
+  padding-bottom: 6rem;
+  padding-top: 2rem;
+  display: flex;
+  /* eklendi */
+  flex-direction: column;
+  /* içerikleri dikeyde hizalar */
+  justify-content: center;
+  /* dikeyde ortalar */
+}
+
+
+.worksTitle {
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  align-self: center;
+}
+
+.worksTitle .highlight {
+  color: rgb(247, 159, 187);
+  /* pembe renk */
+}
+
+.worksDesc {
+  color: #ccc;
+  font-size: 1rem;
+  max-width: 700px;
+  margin: 0 auto 2rem;
+  line-height: 1.6;
+}
+
+.carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carouselWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  height: 350px;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+.carouselImg {
+  position: absolute;
+  width: 200px;
+  height: 280px;
+  border-radius: 12px;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+  object-fit: cover;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+.navBtn {
+  background: none;
+  border: none;
+  font-size: 3rem;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.2s ease;
+  z-index: 3;
+}
+
+.navBtn:hover {
+  color: #999;
+}
+
+.left {
+  margin-right: 1rem;
+}
+
+.right {
+  margin-left: 1rem;
+}
+
+/* === Responsive === */
+@media screen and (max-width: 768px) {
+  .carousel {
+    width: 100%;
+    padding: 0 0.5rem;
+    box-sizing: border-box;
+  }
+
+  .carouselWrapper {
+    max-width: 100%;
+    height: 280px;
+  }
+
+  .carouselImg {
+    width: 160px;
+    height: 220px;
+  }
+
+  .navBtn {
+    font-size: 2rem;
+  }
+
+  .left {
+    margin-right: 0.25rem;
+  }
+
+  .right {
+    margin-left: 0.25rem;
+  }
+}

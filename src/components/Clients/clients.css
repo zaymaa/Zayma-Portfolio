@@ -1,0 +1,134 @@
+#clients {
+    max-width: 1200px;
+    height: calc(100vh - 4rem);
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+    text-align: center;
+    justify-content: center;
+}
+
+.clients-title {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    align-self: center;
+}
+
+.clients-title .highlight {
+    color: rgb(247, 159, 187);
+    /* pembe renk */
+}
+
+.clients-intro {
+    color: #ccc;
+    max-width: 800px;
+    margin: 0 auto 2rem auto;
+    /* ortala ve kartlarla araya boşluk bırak */
+    font-size: 1rem;
+    line-height: 1.6;
+    /* kart arka planıyla kontrast için beyaz veya açık renk */
+    text-align: center;
+}
+
+
+.clients-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+}
+
+.skill-card {
+    background: rgba(247, 159, 187, 0.50);
+    /* %85 opaklık, hafif şeffaf */
+    border-radius: 1rem;
+    padding: 1rem 0.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: pointer;
+    z-index: 1;
+    transform-origin: center;
+    color: #fff;
+    /* yazılar beyaz olsun */
+
+}
+
+.skill-card .icon img {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 0.8rem;
+}
+
+.skill-card h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.skill-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skill-card li {
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+    color: #fff;
+    /* yazılar beyaz */
+}
+
+/* Hover efekti: büyü ve öne çıkma */
+.skill-card:hover {
+    transform: scale(1.4);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+}
+
+.links .link {
+    width: 40px;
+    height: 40px;
+    margin: 0 0.5rem;
+    cursor: pointer;
+    border-radius: 50%; /* ikonun yuvarlak kalmasını sağlar */
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.links .link:hover {
+    transform: scale(1.2); /* hafif büyüme */
+    box-shadow: 0 4px 12px rgba(247, 159, 187, 0.3); /* hafif glow efekti */
+}
+
+.links .link:active {
+    transform: scale(0.95); /* tıklanınca hafif küçülme */
+    box-shadow: 0 2px 6px rgba(247, 159, 187, 0.2);
+}
+
+
+@media screen and (max-width: 840px) {
+    #clients {
+        height: auto;           /* Sabit yüksekliği kaldır */
+        min-height: 60vh;       /* İçerik azsa biraz boşluk bırak */
+        padding: 2rem 1rem;     /* İçerik ile kenarlar arası boşluk */
+        justify-content: flex-start; /* Üstten başlasın, taşmayı önler */
+    }
+
+    .clients-grid {
+        gap: 1rem;              /* Kartlar arası boşluk küçültü */
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #clients {
+        padding: 1rem;
+    }
+
+    .clients-grid {
+        gap: 0.75rem;
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+}

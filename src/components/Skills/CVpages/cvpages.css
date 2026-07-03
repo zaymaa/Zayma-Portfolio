@@ -1,0 +1,169 @@
+/* ===== CV Page Container ===== */
+.cvPage {
+    width: 100%;
+    min-height: 100vh;
+    background-color: rgb(30, 30, 30);
+    padding: 50px 15px;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+/* Başlık */
+.cvTitle {
+    text-align: center;
+    color: #fff;
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    align-self: center;
+}
+
+.highlight {
+  color: #f79fbb;
+  font-weight: 600;
+}
+
+/* Ana timeline container */
+.horizontalTimeline {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 900px;
+    margin: 0 auto;
+    padding-top: 10px;
+}
+
+/* Work Timeline için daha sık aralık */
+.horizontalTimeline.compact {
+    justify-content: left;
+    gap: 80px; /* Eski hali 180px gibiydi */
+}
+
+
+/* Çizgi */
+.timelineLine {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #f79fbb;
+    z-index: 1;
+    opacity: 0.9;
+}
+
+/* Noktalar */
+.timelineDot {
+    width: 12px;
+    height: 12px;
+    background-color: #f79fbb;
+    border-radius: 50%;
+    position: relative;
+    z-index: 2;
+    margin: 0 auto;
+}
+
+/* Kart kutusu */
+.contentBox {
+    background-color: rgb(50, 50, 50);
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-top: 30px;
+    text-align: center;
+    width: 180px;
+    transition: all 0.3s ease;
+    z-index: 3;
+}
+
+.contentBox:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(247, 159, 187, 0.5); /* pembe gölge */
+}
+
+/* Yazılar */
+.schoolTitle {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 2px;
+}
+
+.schoolLocation {
+    font-size: 0.8rem;
+    color: #ccc;
+    margin-bottom: 2px;
+}
+
+.schoolYear {
+    font-size: 0.75rem;
+    color: #f79fbb;
+}
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cvFrame {
+    width: 90%;
+    height: 300px;
+  }
+
+  .cvFrame:hover {
+    height: 700px;
+  }
+}
+
+@media (max-width: 768px) {
+    .horizontalTimeline {
+        flex-direction: row; /* yatay */
+        justify-content: space-between; /* eşit dağıt */
+        overflow-x: hidden; /* scroll yok */
+        padding: 10px 5px; 
+        gap: 5px; 
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .timelineItem {
+        flex: 1 1 0; /* tüm yatay alanı eşit paylaş */
+        margin-bottom: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: left;
+    }
+
+    .contentBox {
+        width: 100%; /* içinde bulunduğu timelineItem kadar */
+        max-width: 120px; /* çok geniş olmasın */
+        padding: 6px 8px;
+        font-size: 0.7rem;
+        margin-top: 10px;
+        align-items: left;
+    }
+
+    .timelineDot {
+        width: 8px;
+        height: 8px;
+    }
+
+    .schoolTitle {
+        font-size: 0.7rem;
+    }
+
+    .schoolLocation {
+        font-size: 0.65rem;
+    }
+
+    .schoolYear {
+        font-size: 0.6rem;
+    }
+
+    .timelineLine {
+        top: 15px;
+        left: 5%;
+        right: 5%;
+        height: 2px;
+        opacity: 0.7;
+    }
+}

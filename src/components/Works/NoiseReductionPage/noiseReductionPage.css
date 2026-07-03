@@ -1,0 +1,151 @@
+.noisePage {
+  width: 100%;
+  min-height: 100vh;
+  background: rgb(30, 30, 30);
+  color: white;
+  padding: 110px 8% 100px;
+  box-sizing: border-box;
+}
+
+.noiseTitle {
+  text-align: center;
+  font-size: 3.2rem;
+  font-weight: 700;
+  margin-bottom: 80px;
+}
+
+.noiseWhiteText {
+  color: #fff;
+}
+
+.noiseGrayText {
+  color: #bfbfbf;
+}
+
+.noiseLowerSection {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 70px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.noiseImages {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  position: relative;
+}
+
+.noiseImageSmall {
+  width: 300px;
+  border-radius: 18px;
+  background: #fff;
+  transition: transform 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+  cursor: pointer;
+  z-index: 1;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+}
+
+.noiseDescription {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.noiseDescriptionCard {
+  background: linear-gradient(135deg, #111, #2a2a2a);
+  color: #fff;
+  padding: 32px 28px;
+  border-radius: 28px;
+  max-width: 460px;
+  text-align: left;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.noiseDescriptionCard h2 {
+  font-size: 1.7rem;
+  margin-bottom: 18px;
+}
+
+.noiseDescriptionCard p {
+  color: #dddddd;
+  line-height: 1.7;
+  font-size: 0.98rem;
+}
+
+.noiseBubbles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.noiseBubbles div {
+  background: #444;
+  color: white;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.noiseBubbles div:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.12);
+}
+
+.noiseButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.noiseButtons a {
+  width: 100%;
+  text-align: center;
+  background: linear-gradient(135deg, #ffffff, #bfbfbf);
+  color: #111;
+  padding: 15px 24px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 800;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+  transition: 0.25s;
+}
+
+.noiseButtons a:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #ffffff, #e0e0e0);
+}
+
+@media screen and (max-width: 950px) {
+  .noiseLowerSection {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .noiseImages {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .noiseImageSmall {
+    width: 45%;
+    min-width: 140px;
+    max-width: 260px;
+  }
+
+  .noiseDescriptionCard {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .noiseDescriptionCard p {
+    text-align: left;
+  }
+}

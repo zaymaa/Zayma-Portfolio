@@ -1,0 +1,16 @@
+.personal-container {
+  padding: 100px 20px;
+  text-align: center;
+  background-color: #fff4f4;
+}
+
+.personal-container h1 {
+  font-size: 32px;
+  color: #222;
+}
+
+.personal-container p {
+  font-size: 18px;
+  color: #444;
+  margin-top: 20px;
+}
